@@ -1,0 +1,10 @@
+sentence-transformers
+chromadb
+numpy
+soundfile
+sounddevice
+faster-whisper
+requests
+pyttsx3
+langchain
+langchain-ollama
